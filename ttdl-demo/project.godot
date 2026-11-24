@@ -18,6 +18,10 @@ config/name="TTDL Demo"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
+[audio]
+
+buses/default_bus_layout="uid://b0iht31clkat6"
+
 [autoload]
 
 SceneManager="*res://Test/scripts/SceneManager.gd"

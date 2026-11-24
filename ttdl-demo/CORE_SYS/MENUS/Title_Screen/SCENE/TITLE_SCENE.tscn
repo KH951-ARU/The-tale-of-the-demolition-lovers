@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://dkc50dmbsbj06"]
+
+[ext_resource type="Script" uid="uid://ce1ugnlo1eb8" path="res://CORE_SYS/MENUS/Title_Screen/SCRIPTS/SCR_Title_Scene.gd" id="1_06q0a"]
+[ext_resource type="Texture2D" uid="uid://8xxdxioxuwvb" path="res://CORE_SYS/MENUS/Title_Screen/ART/shared image.jpg" id="1_16heh"]
+
+[node name="TitleScene" type="Control" unique_id=598924684]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_06q0a")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=571081421]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_16heh")
+expand_mode = 1
+
+[node name="PlayBUT" type="Button" parent="." unique_id=1189643228]
+layout_mode = 0
+offset_left = 23.0
+offset_top = 51.0
+offset_right = 94.0
+offset_bottom = 86.0
+text = "Play"
+
+[node name="SettingBUT" type="Button" parent="." unique_id=1680135861]
+layout_mode = 0
+offset_left = 23.0
+offset_top = 90.0
+offset_right = 94.0
+offset_bottom = 125.0
+text = "Settings"
+
+[node name="QuitBUT" type="Button" parent="." unique_id=499891898]
+layout_mode = 0
+offset_left = 36.0
+offset_top = 133.0
+offset_right = 122.0
+offset_bottom = 210.0
+scale = Vector2(0.5, 0.5)
+text = "So long &  good bye"
+autowrap_mode = 3
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1991585109]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 163.0
+offset_bottom = 52.0
+bbcode_enabled = true
+text = "[color=red][b][i][outline_size={5}][outline_color={0,0,0,0}]The Tale Of The Demolition Lovers"
+fit_content = true
+autowrap_mode = 2
+
+[connection signal="pressed" from="PlayBUT" to="." method="_on_play_but_pressed"]
+[connection signal="pressed" from="QuitBUT" to="." method="_on_quit_but_pressed"]
